@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toloba Shareqah | The Student Hub</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#0f172a',  /* Deep Navy */
+                            primary: '#3b82f6', /* Bright Blue */
+                            accent: '#f59e0b', /* Gold/Amber */
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Glassmorphism Effects */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .glass-nav {
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(10px);
+        }
+        
+        /* Gradient Text */
+        .text-gradient {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Abstract Background Shapes */
+        .blob {
+            position: absolute;
+            filter: blur(80px);
+            z-index: -1;
+            opacity: 0.5;
+            animation: float 10s infinite ease-in-out;
+        }
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(20px, -20px); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 overflow-x-hidden selection:bg-brand-primary selection:text-white">
+
+    <nav class="fixed w-full z-50 glass-nav border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-10 h-10 bg-brand-primary rounded-xl flex items-center justify-center text-white text-lg shadow-lg shadow-blue-500/30">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-white font-bold text-lg leading-none tracking-tight">Toloba</span>
+                    <span class="text-brand-accent text-xs font-bold tracking-widest uppercase">Shareqah</span>
+                </div>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#about" class="text-slate-300 hover:text-white text-sm font-medium transition-colors">About</a>
+                <a href="#services" class="text-slate-300 hover:text-white text-sm font-medium transition-colors">Services</a>
+                <a href="#community" class="text-slate-300 hover:text-white text-sm font-medium transition-colors">Community</a>
+            </div>
+
+            <a href="#join" class="hidden md:inline-flex px-5 py-2.5 bg-white text-slate-900 rounded-full text-sm font-bold hover:bg-brand-accent transition-all shadow-lg hover:shadow-amber-500/20">
+                Join Group
+            </a>
+
+            <button class="md:hidden text-white text-xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <header class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 px-6">
+        <div class="blob bg-blue-500 w-96 h-96 rounded-full top-0 right-0 -mr-20 -mt-20"></div>
+        <div class="blob bg-amber-400 w-64 h-64 rounded-full bottom-0 left-0 -ml-10 mb-20 opacity-30"></div>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div data-aos="fade-up" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/50 border border-slate-200 text-slate-600 text-xs font-bold uppercase tracking-wider mb-8 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                The #1 Student Community in Sharjah
+            </div>
+            
+            <h1 data-aos="fade-up" data-aos-delay="100" class="text-5xl lg:text-7xl font-extrabold text-slate-900 tracking-tight mb-6">
+                Connect. Learn. <br>
+                <span class="text-gradient">Thrive Together.</span>
+            </h1>
+            
+            <p data-aos="fade-up" data-aos-delay="200" class="text-lg text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Your gateway to student life in Sharjah. Access study resources, find housing, join transport groups, and connect with students from UoS, AUS, and beyond.
+            </p>
+
+            <div data-aos="fade-up" data-aos-delay="300" class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#services" class="w-full sm:w-auto px-8 py-4 bg-slate-900 text-white rounded-xl font-bold hover:bg-slate-800 transition-all flex items-center justify-center gap-2 shadow-xl shadow-slate-900/20">
+                    Explore Services <i class="fa-solid fa-arrow-down"></i>
+                </a>
+                <a href="https://wa.me/YOUR_NUMBER" class="w-full sm:w-auto px-8 py-4 bg-white text-slate-900 border border-slate-200 rounded-xl font-bold hover:bg-slate-50 transition-all flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-green-500 text-xl"></i> Contact Us
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900">Everything You Need</h2>
+                <p class="text-slate-500 mt-2">Replace your linktree with a proper toolkit.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div data-aos="fade-up" class="group p-8 rounded-3xl bg-slate-50 border border-slate-100 hover:border-blue-200 transition-all hover:shadow-xl hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-white rounded-2xl shadow-sm flex items-center justify-center text-blue-600 text-2xl mb-6 group-hover:bg-blue-600 group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-folder-open"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Student Resources</h3>
+                    <p class="text-sm text-slate-500 mb-6">Access shared drives, past papers, and notes for your major.</p>
+                    <a href="#" class="text-blue-600 font-bold text-sm hover:underline">Open Drive &rarr;</a>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="100" class="md:col-span-2 p-8 rounded-3xl bg-slate-900 text-white relative overflow-hidden group">
+                    <div class="absolute right-0 bottom-0 opacity-10 transform translate-x-10 translate-y-10 group-hover:scale-110 transition-transform duration-500">
+                        <i class="fa-solid fa-bus text-9xl"></i>
+                    </div>
+                    <div class="relative z-10">
+                        <div class="w-14 h-14 bg-white/10 backdrop-blur-md rounded-2xl flex items-center justify-center text-brand-accent text-2xl mb-6">
+                            <i class="fa-solid fa-car"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-2">Transport & Carpool</h3>
+                        <p class="text-slate-400 mb-8 max-w-md">Find reliable transport to University City, Muweilah, and Dubai. Join our active carpool groups.</p>
+                        <a href="#" class="inline-block px-6 py-3 bg-brand-accent text-slate-900 font-bold rounded-xl hover:bg-white transition-colors">
+                            Find a Ride
+                        </a>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="200" class="md:col-span-2 p-8 rounded-3xl bg-amber-50 border border-amber-100 flex flex-col sm:flex-row items-center justify-between gap-6 hover:shadow-lg transition-all">
+                    <div>
+                        <div class="flex items-center gap-3 mb-3">
+                            <i class="fa-solid fa-house text-amber-600 text-2xl"></i>
+                            <h3 class="text-xl font-bold text-slate-900">Accommodation</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 max-w-md">Looking for a roommate or an apartment in Sharjah? Check our verified listings.</p>
+                    </div>
+                    <a href="#" class="px-6 py-3 bg-white text-amber-600 font-bold rounded-xl shadow-sm whitespace-nowrap hover:bg-amber-600 hover:text-white transition-colors">
+                        Browse Housing
+                    </a>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="300" class="p-8 rounded-3xl bg-blue-50 border border-blue-100 hover:border-blue-200 transition-all">
+                    <div class="w-14 h-14 bg-white rounded-2xl shadow-sm flex items-center justify-center text-blue-600 text-2xl mb-6">
+                        <i class="fa-solid fa-calendar-day"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-2">Events</h3>
+                    <p class="text-sm text-slate-500 mb-6">Workshops, meetups, and student hangouts.</p>
+                    <a href="#" class="text-blue-600 font-bold text-sm hover:underline">View Calendar &rarr;</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="join" class="py-20 px-6">
+        <div class="max-w-4xl mx-auto bg-gradient-to-br from-slate-900 to-slate-800 rounded-3xl p-8 md:p-12 text-center text-white shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-64 h-64 bg-blue-500 rounded-full blur-3xl opacity-20 -translate-x-1/2 -translate-y-1/2"></div>
+            
+            <div class="relative z-10">
+                <i class="fa-brands fa-whatsapp text-6xl text-green-500 mb-6 block mx-auto"></i>
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Join the Toloba Community</h2>
+                <p class="text-slate-300 mb-8 text-lg">Stay updated with the latest news, events, and discussions. Join our official WhatsApp group today.</p>
+                <button class="px-8 py-4 bg-green-500 text-white rounded-xl font-bold text-lg hover:bg-green-400 transition-all shadow-lg shadow-green-500/30 transform hover:scale-105">
+                    Join WhatsApp Group
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white border-t border-slate-100 py-12 px-6">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-slate-900 rounded-lg flex items-center justify-center text-white text-sm">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <span class="font-bold text-slate-900">Toloba Shareqah</span>
+            </div>
+            
+            <div class="flex gap-6 text-slate-400">
+                <a href="#" class="hover:text-brand-primary transition-colors"><i class="fa-brands fa-instagram text-xl"></i></a>
+                <a href="#" class="hover:text-brand-primary transition-colors"><i class="fa-brands fa-twitter text-xl"></i></a>
+                <a href="#" class="hover:text-brand-primary transition-colors"><i class="fa-brands fa-telegram text-xl"></i></a>
+            </div>
+            
+            <p class="text-slate-400 text-sm">© 2024 Toloba Shareqah. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+        });
+    </script>
+</body>
+</html>
